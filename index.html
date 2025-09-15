@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+         <div class="header">
+    <span><i>Dress</i></span>
+    <span><i>Collection</i></span>
+         <a href="#casual">
+        <button class="btn" onclick="showGallery()">Show More</button>
+        </a>
+
+        <div class="main">
+         <div class="img">
+        <img src="./assets/party wear zincjpg.jpg" alt="" class="img1">
+        </div>
+         <div class="img">
+        <img src="./assets/purple casual.jpeg" alt="" class="img2">
+       </div>
+</div>
+     </div>
+
+     <div  id="alldresses" style="display: none;">
+      <h3> Casual Dresses</h3>
+     <!-- <h3>Casual Dresses</h3> -->
+      <div class="image-container">
+          <img src="./assets/casual pirple.jpg" height="300px" class="img-box">
+          <img src="./assets/red casual.jpg" height="300px " class="img-box">
+          <img src="./assets/green casual.jpeg" height="300px" class="img-box">
+          <img src="./assets/casual.jpeg" height="300px" class="img-box">
+          <img src="./assets/carrort casual.jpeg" height="300px" class="img-box">
+          <img src="./assets/printedjpg.jpg" height="300px" class="img-box">
+          <img src="./assets/printed.jpg" height="300px" class="img-box">
+          <img src="./assets/black casual.jpg" height="300px" class="img-box">
+          <img src="./assets/white.jpeg" height="300px" class="img-box">
+          <img src="./assets/skin.jpg" height="300px" class="img-box">
+          <img src="./assets/casual.jpg" height="300px" class="img-box">
+          <img src="./assets/yellow casual.jpg" height="300px" class="img-box">
+          <img src="./assets/casual red.jpg" height="300px" class="img-box">
+          <img src="./assets/printed casual.jpg" height="300px" class="img-box">
+          <img src="./assets/white casual.jpeg" height="300px" class="img-box">
+          <img src="./assets/printed mix.jpg" alt="">
+     </div>
+
+      <h3>Party Wear Dresses</h3>
+      <div class="image-container2">
+        <img src="./assets2/black party wear.jpg" alt="">
+        <img src="./assets2/dew party wear.jpg" alt="">
+        <img src="./assets2/grey party wear.jpg" alt="">
+        <img src="./assets2/white party wear.jpeg" alt="">
+        <img src="./assets2/party wear pink.jpg" alt="">
+        <img src="./assets2/party wear.jpg" alt="">
+        <img src="./assets2/sky party wear.jpg" alt="">
+        <img src="./assets2/mehroon party wear.jpg" alt="">
+        <img src="./assets2/teapink party wear.jpg" alt="">
+        <img src="./assets2/zink party wear.jpg" alt="">
+        <img src="./assets2/495e9e8ed2d3101226c2e4baa2d33c46.jpg" alt="">
+        <img src="./assets2/seagreen party wear.jpg" alt="">
+        <img src="./assets2/skin party wear.jpg" alt="">
+        <img src="./assets2/parrort.jpg" alt="">
+        <img src="./assets2/peach party wear.jpg" alt="">
+        <img src="./assets2/black partywear.jpg" alt="">
+
+      </div>
+       
+      <h3>Formal Dresses</h3>
+      <div class="image-container3">
+        <img src="./assets3/76a4172fba863044d4724273f0f85b02.jpg" alt="">
+        <img src="./assets3/formal frock.jpg" alt="">
+        <img src="./assets3/formal olive.jpg" alt="">
+        <img src="./assets3/formal peach.jpeg" alt="">
+        <img src="./assets3/pentcoat.jpg" alt="">
+        <img src="./assets3/formal zink.jpeg" alt="">
+        <img src="./assets3/fromal blue.jpg" alt="">
+        <img src="./assets3/jeans yellow.jpeg" alt="">
+        <img src="./assets3/pink formal.jpeg" alt="">
+        <img src="./assets3/skin pent.jpeg" alt="">
+        <img src="./assets3/sky fromal.jpg" alt="">
+        <img src="./assets3/western.black.jpg" alt="">
+        <img src="./assets3/pink formal.jpg" alt="">
+        <img src="./assets3/formal peach white.jpg" alt="">
+        <img src="./assets3/fromal zink skin.jpg" alt="">
+        <img src="./assets3/sky pentcoatjpg.jpg" alt="">
+
+      </div>
+     <!-- </div> -->
+
+     <footer>
+      <div class="footer">
+        <ul style=" list-style: none; margin-top: 35px;">
+          <li style="font-weight: bold; font-size: 30px;">Customer Care</li>
+          <li style="font-size: 20px;">Customer Review</li>
+          <li style="font-size: 20px;">Track your order</li>
+        </ul>
+
+
+        <ul style="list-style: none; margin-top: 35px;" >
+          <li style="font-weight: bold; font-size: 30px;">Contact Us</li>
+          <li style="font-size: 20px;">FAQ</li>
+          <li style="font-size: 20px;">Returns</li>
+        </ul>
+
+      </div>
+      <br>
+      <hr>
+      <div class="copy">
+        &copy;2023 Dress Collection
+      </div>
+     </footer>
+     </div>
+<script>
+
+  function showGallery() {
+    var gallery = document.getElementById("alldresses");
+    gallery.style.display = "block";
+    gallery.scrollIntoView({ behavior: "smooth" }); // Smooth scroll
+  }
+
+</script>
+
+</body>
+</html>
